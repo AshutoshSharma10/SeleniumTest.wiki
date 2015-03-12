@@ -150,4 +150,7 @@ The test results will also be shown in the console.
    
 6) Generate Report: The maven ‘site’ command to generate the Html and other information.   
 The report will looks as below:   
-   
+
+![](C:\Users\sharma_as\Desktop\selenium report.jpg)
+
+For complete code, please visit https://github.com/AshutoshSharma10/SeleniumTest.git

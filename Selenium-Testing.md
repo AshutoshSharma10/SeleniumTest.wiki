@@ -5,7 +5,7 @@ How Selenium RC works
 Automated testing with selenium requires selenium server and selenium client needs the binaries to write selenium commands. The client commands are communicated to the selenium server and the server then translates these commands into selenium core JavaScript commands. These core JavaScript commands are then forwarded to the browser. The JavaScript interpreter in the browsers executes the server provided JavaScript and runs the selenium action or verification you specified in your test script.   
 Selenium RC Architecture:   
     
-   
+   ![](http://www.seleniumhq.org/docs/_images/chapt5_img01_Architecture_Diagram_Simple.png)
    
 Implementation Steps   
 1) Project creation: Create a Maven project in eclipse or any IDE.   

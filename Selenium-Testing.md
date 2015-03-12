@@ -60,15 +60,17 @@ public class SeleniumTest extends SeleneseTestCase {
         System.out.println("@After - tearDown");   
     }   
 }    
-6)  Server Start/Stop: The selenium server should be up while executing the test cases and should be shut down after the test cases executed. For this the server should be start and stop via code. Below is the code to start stop the server programmatically:   
- package selnium;   
+6)  Server Start/Stop: The selenium server should be up while executing the test cases and should be shut down after the test cases executed. For this the server should be start and stop via code. Below is the code to start stop the server programmatically: 
+  
+package selnium;   
 import java.net.BindException;   
 import java.net.ServerSocket;   
 import org.openqa.selenium.server.RemoteControlConfiguration;   
 import org.openqa.selenium.server.SeleniumServer;   
 import com.thoughtworks.selenium.Selenium;   
    
-@SuppressWarnings("deprecation")   
+@SuppressWarnings("deprecation")
+   
 public class Server {   
 	public static SeleniumServer server;
 	
